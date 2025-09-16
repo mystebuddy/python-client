@@ -1,0 +1,21 @@
+# MSB Aurora v1 API Client Requirements
+# 
+# Install with: pip install -r requirements_client.txt
+
+# Core HTTP client library
+requests>=2.25.0
+
+# Optional: Enhanced JSON handling
+# jsonschema>=3.2.0
+
+# Optional: Better datetime handling
+# python-dateutil>=2.8.0
+
+# Optional: Improved logging
+# coloredlogs>=15.0
+
+# Development dependencies (optional)
+# pytest>=6.0.0
+# pytest-cov>=2.10.0
+# black>=21.0.0
+# flake8>=3.8.0
