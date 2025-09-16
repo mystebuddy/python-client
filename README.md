@@ -1,10 +1,10 @@
-# MSB Aurora v1 API Client
+# MSB API Client
 
-A Python client library and example script for integrating with the MSB Aurora v1 ASD-STE100 compliance API.
+A Python client library and example script for integrating with the MSB ASD-STE100 compliance API.
 
 ## Overview
 
-MSB Aurora v1 is a Simplified Technical English (STE) compliance analyzer that helps technical writers ensure their documentation meets ASD-STE100 standards. This client provides an easy way to integrate STE analysis into your Python applications.
+MSB is a Simplified Technical English (STE) compliance analyzer that helps technical writers ensure their documentation meets ASD-STE100 standards. This client provides an easy way to integrate STE analysis into your Python applications.
 
 ## Features
 
@@ -213,7 +213,7 @@ import sys
 def main():
     parser = argparse.ArgumentParser(description='Analyze text for STE compliance')
     parser.add_argument('text', help='Text to analyze')
-    parser.add_argument('--api-key', required=True, help='MSB Aurora API key')
+    parser.add_argument('--api-key', required=True, help='MSB API key')
     
     args = parser.parse_args()
     
@@ -240,11 +240,11 @@ if __name__ == '__main__':
 
 - Python 3.7 or higher
 - `requests` library
-- Valid MSB Aurora API key with active subscription
+- Valid MSB API key with active subscription
 
 ## Support
 
-- **Documentation**: [MSB Aurora Documentation](https://my-ste-buddy.com/docs)
+- **Documentation**: [MSB Documentation](https://my-ste-buddy.com/docs)
 - **API Reference**: [API Documentation](https://my-ste-buddy.com/api-docs)
 - **Support**: [Contact Support](https://my-ste-buddy.com/support)
 - **ASD-STE100 Guide**: [STE Specification](https://my-ste-buddy.com/ste-guide)
